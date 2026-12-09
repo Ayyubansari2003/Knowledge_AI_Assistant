@@ -1,0 +1,16 @@
+langchain
+langchain-community
+langchain-core
+langchain-text-splitters
+langchain-ollama
+langchain-chroma
+chromadb
+pypdf
+fastapi
+pydantic
+uvicorn[standard]
+streamlit
+requests
+httpx
+ollama
+python-dotenv
